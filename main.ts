@@ -1,3 +1,13 @@
+// The Inkbound Cartographer — entry program for the best maze game bounty.
+// The game itself lives in game/ as plain static files: a seeded procedural
+// labyrinth on parchment, Compass Seals hidden at the dead ends, a gold EXIT
+// gate that unseals only when every seal is gathered, a charted map that
+// fills in as you walk, and a run timed to the tenth of a second and counted
+// step by step against the optimal route. This program hands that game in:
+// it copies game/ and screenshots/ beside this file into the output folder
+// and writes the dossier the judge reads, exactly as the kit prescribes.
+// Original code, original art, no library, no network request anywhere.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
